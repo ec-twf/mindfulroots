@@ -279,3 +279,33 @@ last 28d). That is the live problem, bigger than queue order: check trig moodsup
 firing. Standing issues unchanged: indexation ~23% keeps the kill-switch engaged (should be 2 new/fire,
 doc still reads 4) and BRAND_COMPARISON_LOW needs human-SERP-checked targets. I touch neither cadence nor
 post bodies by design.
+
+## 2026-11-29
+
+Patterns 2026-11-20 (newest; delta vs 2026-11-13 available). WINNERS — types brand-comparison
+(ipp 198.7, pos 16.2, imp 1192) and comparison (95.1, 28.4, 1141); clusters ashwagandha (105.9/27.5),
+b-complex (192.8/15.8), saffron-extract (117.2/8.4), vitamin-d3 (78.0/25.8). PROMISING: safety (1 imp,
+report-only), magnesium-glycinate (15.5@5.8), l-theanine, 5-htp. LAGGING: none — omega-3-fish-oil sits at
+pos 59.2 (just under the 60 floor) so it stays NEUTRAL, not LAGGING. Notable deltas: comparison type
++14.9 ipp / -1.7 pos (improving), b-complex cluster +30.8 ipp, pillar +25.0 ipp; vitamin-d3 -51 ipp but
+that is page-count dilution (1→2 pages), still a winner at pos 25.8.
+
+QUEUE_REORDER 31 (count preserved). brand-comparison + the single comparison line → P1 top (winner-cluster
+b-complex/saffron/ashwagandha ahead of probiotic + lavender-fine comparison); safety → P1 after winners;
+all interaction/dosage/explainer → P2. Only PRIORITY + order changed, content fields untouched.
+BRAND_COMPARISON_DEPTH 4 → BRAND_COMPARISON_LOW fired (4<14): the 2-of-3 winner slot has ~1 fire of
+runway and discovery proposed 0 brand-comparison targets. QUEUE_DEPTH 31, no QUEUE_LOW.
+
+Indexation (pages 2026-11-20, 9d, gate passed). 76/106 LIKELY_UNINDEXED ≈ 28% indexed — improved from
+~23% last week (82 unindexed). INDEXATION_WARNING NOT fired: denominator is posts-published-last-28d = 0.
+Publishing has been halted since 2026-10-11 (49 days, 0 new posts), so the cadence % is undefined and a
+new-post cut is moot. CTR_UNDERPERFORM (report-only): 12 rows — b-complex-vs-b1 0.2%@12.6,
+saffron-extract-vs-affron 0.9%@7.8 (+5 anchors @5.4), shoden-vs-ksm-66 1.1%@9.6, quatrefolic-vs-metafolin
+anchors @5.7. Agent retrieval 3 rows / 7 imp, all MSKCC-authority bot queries, none ≥10, filter holding
+(5-htp-serotonin-safety now 4 imp vs the old 210) — no GEO action. Buy-intent 0 missing, answer-box 0
+missing; refresh-queue untouched. DISCOVERY 40 proposed / 0 appended (queue not low).
+
+Next action: HUMAN — publishing still dead for 49 days (last post 2026-10-11). That is the live problem,
+not queue order: check the generate Routine/trigger is firing. Standing: indexation ~28% keeps the
+kill-switch zone, BRAND_COMPARISON_LOW needs human-SERP-checked targets. Cadence and post bodies untouched
+by design.
