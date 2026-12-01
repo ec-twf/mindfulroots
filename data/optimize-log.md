@@ -309,3 +309,24 @@ Next action: HUMAN — publishing still dead for 49 days (last post 2026-10-11).
 not queue order: check the generate Routine/trigger is firing. Standing: indexation ~28% keeps the
 kill-switch zone, BRAND_COMPARISON_LOW needs human-SERP-checked targets. Cadence and post bodies untouched
 by design.
+
+## 2026-12-01 (patterns 2026-11-27, pages 2026-11-27 4d — freshness gate passed)
+WINNERS: brand-comparison type (188.2 ipp @ pos 16.7, 1129 imp); clusters b-complex (202.8/17.9),
+ashwagandha (97.2/29.1), saffron-extract (111.0/9.0), vitamin-d3 (85.0/29.4). PROMISING: magnesium-glycinate
+(15.5@5.8), 5-htp (5.0@21.6), l-theanine (1.5@28.3) — all ipp<20. LAGGING: none (highest pos is
+omega-3-fish-oil 59.2, under the 60 floor → NEUTRAL). Notable deltas: omega-3 +64 ipp (3→2 pages dilution),
+b-complex +10 ipp, interaction pos 42.2→36.0; type,safety dropped out of patterns entirely this week.
+QUEUE_REORDER 31 (count preserved, content fields untouched): 4 brand-comparison → P1 top (winner-cluster
+b-complex/saffron/ashwagandha ahead of probiotic-gut-brain); everything else → P2 with ashwagandha/b-complex
+winner-cluster lines pulled ahead of the lavender comparison+safety block.
+Indexation: 78/106 LIKELY_UNINDEXED (~26% indexed) — flat vs last week's 76, trajectory 82→76→78.
+INDEXATION_WARNING NOT fired: posts-published-last-28d = 0, so the ratio is undefined and a new-post cut is
+moot. CTR_UNDERPERFORM (report-only): 10 rows — saffron-extract-vs-affron 0.9%@8.4 + 5 of its anchors @~5.7,
+shoden-vs-ksm-66 1.2%@9.4, 3 quatrefolic-vs-metafolin anchors @5.9; b-complex-vs-b1 fell out of the gate
+(pos 15.3>15) despite 0.2% CTR. Agent retrieval: 0 rows this week (filter holding; no GEO action). Buy-intent
+0 missing, answer-box 0 missing → refresh-queue untouched. DISCOVERY 40 proposed / 0 appended (queue not low).
+BRAND_COMPARISON_LOW fired (4<14): the 2-of-3 winner slot has ~1 fire of runway and discovery proposed 0
+brand-comparison targets.
+Next action: HUMAN — publishing dead 51 days (last post 2026-10-11). Queue order is tuned but irrelevant while
+the generator is not firing; verify the content Routine/trigger. Secondary: brand-comparison depth needs
+human-SERP-checked targets. Post bodies and cadence untouched by design.
