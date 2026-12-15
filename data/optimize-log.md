@@ -330,3 +330,28 @@ brand-comparison targets.
 Next action: HUMAN — publishing dead 51 days (last post 2026-10-11). Queue order is tuned but irrelevant while
 the generator is not firing; verify the content Routine/trigger. Secondary: brand-comparison depth needs
 human-SERP-checked targets. Post bodies and cadence untouched by design.
+
+## 2026-12-15 (patterns 2026-12-11 vs 2026-12-04 both present; pages 2026-12-11 4d — freshness gate passed)
+WINNER: brand-comparison type (pos 18.3, ipp 131.0, 786 imp); clusters b-complex (26.6/142.8/571) and
+saffron-extract (11.4/91.2/365). PROMISING: magnesium-glycinate cluster (pos 6.7, ipp 7.5 <20) — too few
+pages, no queue effect. LAGGING: none (highest pos omega-3-fish-oil 56.3, under the 60 floor). Deltas w/w:
+nearly every row lost ipp and worsened position (b-complex -54 ipp/+5.7 pos, brand-comparison -36 ipp,
+comparison -16 ipp; only omega-3/dosage/interaction/rhodiola/duration improved position) — broad softening,
+consistent with no fresh content landing.
+QUEUE_REORDER 31 (count preserved, content fields untouched, no priorities changed): only the 3 b-complex
+(winner-cluster) dosage lines pulled to the front of the P2 band; the 4 brand-comparison P1 lines unchanged.
+The mechanical cluster rule also promoted the junk line "b complex dosage for cattle" — flag for human pruning
+(this job cannot delete queue lines).
+Indexation: 74/106 published posts absent from the GSC pages proxy. INDEXATION_WARNING did NOT fire:
+posts-published-last-28d = 0, so the ratio is undefined and a new-post cadence cut is moot. ROOT CAUSE
+unchanged from 2026-12-01: newest published post is 2026-10-11 — publishing now dead 65 days. The generator
+Routine is not firing; queue order is tuned but unconsumed.
+CTR_UNDERPERFORM (report-only, 6): 5 saffron-extract-vs-affron anchors @pos~6 0% + shoden-vs-ksm-66 pos 9.4 0%.
+Title/meta rewrites, not body — not acted on. Agent retrieval: 3 rows / 14 imp, no page >=10 (filter holding,
+no GEO action). Buy-intent 0 missing, answer-box 0 missing → refresh-queue untouched.
+Depth: QUEUE_DEPTH 31 (no QUEUE_LOW). BRAND_COMPARISON_DEPTH 4 (<14) → BRAND_COMPARISON_LOW: the 2-of-3
+brand-comparison slot will starve the moment publishing resumes; needs human SERP-checked targets.
+DISCOVERY 40 proposed / 0 appended (queue not low) → data/discovery/2026-12-15-proposed-queue-lines.txt for review.
+Next action: HUMAN — the content Routine has not published in 65 days (since 2026-10-11) and was already flagged
+on 2026-12-01 at 51 days. This, not queue order, is why rankings are softening and ~70% of posts show no
+impressions. Verify/restart the generator trigger, then feed in human-validated brand-comparison targets.
