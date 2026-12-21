@@ -1,0 +1,17 @@
+dimension,value,pages,pages_with_buy_intent,impressions,clicks,impressions_per_page,avg_position
+type,comparison,11,11,720,1,65.5,46.8
+type,brand-comparison,5,5,540,10,108.0,18.7
+cluster,b-complex,4,4,387,1,96.8,33.2
+cluster,ashwagandha,8,8,374,1,46.8,38.3
+cluster,omega-3-fish-oil,1,1,298,0,298.0,56.1
+cluster,saffron-extract,4,4,279,9,69.8,12.1
+type,dosage,3,3,195,0,65.0,41.2
+cluster,vitamin-d3,2,2,137,0,68.5,42.9
+type,interaction,5,5,100,0,20.0,30.8
+cluster,rhodiola-rosea,3,3,81,0,27.0,31.1
+type,pillar,1,1,53,0,53.0,56.8
+cluster,lifestyle-foundations,2,2,48,0,24.0,51.6
+type,duration,2,2,18,0,9.0,44.4
+cluster,5-htp,1,1,14,0,14.0,37.7
+cluster,magnesium-glycinate,3,3,9,0,3.0,9.9
+type,explainer,1,1,1,0,1.0,52.0
