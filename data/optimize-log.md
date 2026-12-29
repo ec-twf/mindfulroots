@@ -355,3 +355,30 @@ DISCOVERY 40 proposed / 0 appended (queue not low) → data/discovery/2026-12-15
 Next action: HUMAN — the content Routine has not published in 65 days (since 2026-10-11) and was already flagged
 on 2026-12-01 at 51 days. This, not queue order, is why rankings are softening and ~70% of posts show no
 impressions. Verify/restart the generator trigger, then feed in human-validated brand-comparison targets.
+
+## 2026-12-29 (patterns 2026-12-25 vs 2026-12-18 both present; pages 2026-12-25 4d — freshness gate passed)
+WINNER: brand-comparison type (pos 18.9, ipp 74.2, 371 imp) and saffron-extract cluster (pos 13.4, ipp 45.8,
+183 imp) — both carry real human clicks (8 and 7), no bot signature. PROMISING: magnesium-glycinate cluster
+(pos 9.9, ipp 3.0<20). LAGGING: none (top position omega-3-fish-oil 56.3 and pillar 59.5, both under the 60
+floor). Deltas w/w: broad softening again — nearly every row lost ipp (omega-3 -96, brand-comparison -34,
+b-complex -26, saffron -24) with positions ~flat; only dosage/rhodiola gained ipp. Consistent with no fresh
+content landing.
+QUEUE_REORDER 31 (count preserved, content fields untouched, no priorities changed): only reorder was pulling
+the saffron-extract (winner-cluster) brand-comparison line ahead of b-complex at the top of the P1 band. P2
+band unchanged (no winner-cluster lines in it).
+Indexation: 79/106 LIKELY_UNINDEXED (~25% indexed), up from 74 (12-15)/78 (12-01). INDEXATION_WARNING did NOT
+fire: posts-published-last-28d = 0, ratio undefined, new-post cut moot. CTR_UNDERPERFORM (report-only, 8): 5
+are saffron-extract-vs-affron anchors (fragments of a page already converting at 4%@12.3, not title defects);
+3 genuine standalone pages — shoden-vs-ksm-66 0%@9.6, /guides/anxiety/ 0%@10.5, quatrefolic-vs-metafolin
+2.0%@10.9. Title/meta rewrites, not body — not acted on. Agent retrieval: 3 rows / 14 imp, no page >=10 (filter
+holding, no GEO action). Buy-intent 0 missing, answer-box 0 missing → refresh-queue untouched.
+Depth: QUEUE_DEPTH 31 (no QUEUE_LOW). BRAND_COMPARISON_DEPTH 4 (<14) → BRAND_COMPARISON_LOW. DISCOVERY 40
+proposed / 0 appended (queue not low); the 40 proposals are 25 interaction/7 dosage/7 safety/1 timing and ZERO
+brand-comparison, so discovery cannot refill the starving slot even if appended → data/discovery/
+2026-12-29-proposed-queue-lines.txt for human review.
+ROOT CAUSE unchanged and escalating: newest published post is 2026-10-11 — publishing now DEAD 79 days (was
+flagged at 51d on 12-01 and 65d on 12-15, still unresolved). Queue order is tuned but unconsumed; this, not
+ranking, is why ipp keeps softening and ~75% of posts show no impressions.
+Next action: HUMAN — the content generator Routine/trigger has not fired in 79 days. Restart/verify it; queue
+tuning is irrelevant until it publishes. Then feed human-SERP-checked brand-comparison targets (4 lines left,
+discovery supplies none). Post bodies and cadence untouched by design.
