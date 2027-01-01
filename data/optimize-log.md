@@ -382,3 +382,30 @@ ranking, is why ipp keeps softening and ~75% of posts show no impressions.
 Next action: HUMAN — the content generator Routine/trigger has not fired in 79 days. Restart/verify it; queue
 tuning is irrelevant until it publishes. Then feed human-SERP-checked brand-comparison targets (4 lines left,
 discovery supplies none). Post bodies and cadence untouched by design.
+
+## 2027-01-01 (patterns 2026-12-25 vs 2026-12-18 — UNCHANGED since 12-29 run; weekly gsc-patterns job has not written a newer file; pages 2026-12-25, 7d, freshness gate passed)
+Scoreboard identical to the 2026-12-29 run (no new GSC snapshot landed), so classifications stand: WINNER =
+brand-comparison type (pos 18.9, ipp 74.2, 371 imp, 8 real clicks) and saffron-extract cluster (pos 13.4, ipp
+45.8, 183 imp, 7 clicks) — checked -agents.csv, no bot signature. PROMISING = magnesium-glycinate cluster
+(pos 9.9, ipp 3.0). LAGGING = none (omega-3 56.3 / pillar 59.5 both under the 60 floor). Deltas w/w still soft.
+QUEUE_REORDER 31: NO-OP this run — the target order (brand-comparison P1 band with winner-cluster saffron first,
+then the NEUTRAL P2 band) already matches the file the 12-29 run committed. Count preserved 31→31, no content
+fields touched, no priorities changed, file left byte-identical.
+Indexation: 79/106 LIKELY_UNINDEXED (~25% indexed). INDEXATION_WARNING did NOT fire / undefined: posts-published-
+last-28d = 0 (denominator 0), so the new-post cut is moot — this is a stale-post/holiday-week snapshot artifact,
+not a new-post indexation failure. CTR_UNDERPERFORM (report-only): 3 genuine standalone pages — shoden-vs-ksm-66
+0%@9.6, /guides/anxiety/ 0%@10.5, quatrefolic-vs-metafolin 2.0%@10.9 (saffron-vs-affron #anchors excluded as
+passage fragments of a page already converting 4%@12.3). Agent retrieval: 3 rows / 14 imp, no page >=10 (filter
+holding). Buy-intent 0 missing, answer-box 0 missing → refresh-queue.txt untouched.
+Depth: QUEUE_DEPTH 31 (no QUEUE_LOW). BRAND_COMPARISON_DEPTH 4 (<14) → BRAND_COMPARISON_LOW. DISCOVERY 40 proposed
+/ 0 appended (queue not low); proposals are interaction/dosage/safety/timing with ZERO brand-comparison and
+include junk ag longtails ("b complex dosage for goats/cattle") → data/discovery/2027-01-01-proposed-queue-lines.txt
+for human review, do NOT auto-append.
+Neither the scale gate (needs >=70% indexed + impressions up; both false) nor the kill switch (triggers only while
+publishing is RUNNING; it is not) fires mechanically — both are moot.
+ROOT CAUSE, now 82 days and escalating (flagged 51d on 12-01, 65d on 12-15, 79d on 12-29, all unresolved): newest
+published post is 2026-10-11, newest draft 2026-10-07, ZERO posts in the last 28d against a documented ~14/week
+cadence. The content generator Routine (moodsupplement-generate, trig_01WwJ2NwCxg9ABveQqhJ5aK2) has not fired in
+~3 months. Queue tuning is irrelevant until it publishes.
+Next action: HUMAN — verify/restart the moodsupplement-generate trigger; nothing this job does matters until it
+publishes again. Then hand-SERP-check brand-comparison targets (only 4 lines left; discovery supplies none).
